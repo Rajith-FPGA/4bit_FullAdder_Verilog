@@ -1,0 +1,1 @@
+Once reset was pressed still shos A=A. Becuase A was connected to a switch and reset was pressed during switch was up.
